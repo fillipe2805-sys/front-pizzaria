@@ -22,11 +22,11 @@ const AppRoutes = () =>{
              element={<HomeFuncionario/>}
            />
             <Route 
-             path="/pizzaria/funcionario/home"
+             path="/home"
              element={<HomeFuncionario/>}
            />
            <Route 
-             path="/pizzaria/funcionario/produtos"
+             path="/produtos"
              element={<ListarProduto/>}
            />
 
