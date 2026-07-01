@@ -1,4 +1,5 @@
 import {
+    HashRouter,
     BrowserRouter,
     Routes,
     Route
@@ -7,12 +8,13 @@ import {
 import HomeFuncionario from "../pages/HomeFuncionario/HomeFuncionario"
 import ListarProduto from "../pages/ListarProduto/ListarProduto"
 
-
+// BrowserRouter: recarrega toda pagina
+// HashRouter: reccarega somente onecessario das paginas
 
 const AppRoutes = () =>{
 
     return (
-     <BrowserRouter>
+     <HashRouter>
         <Routes>
           
            <Route 
@@ -29,8 +31,7 @@ const AppRoutes = () =>{
            />
 
         </Routes>
-     
-     </BrowserRouter>
+     </HashRouter>
     )
 }
 
