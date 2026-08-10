@@ -1,4 +1,3 @@
-
 import styles from "./MenuFuncionario.module.css"
 
 import { Link } from "react-router-dom"

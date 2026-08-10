@@ -7,6 +7,7 @@ import {
 
 import HomeFuncionario from "../pages/HomeFuncionario/HomeFuncionario"
 import ListarProduto from "../pages/ListarProduto/ListarProduto"
+import ListarCategoria from "../pages/ListarCategoria/ListarCategoria"
 
 // BrowserRouter: recarrega toda pagina
 // HashRouter: reccarega somente onecessario das paginas
@@ -28,6 +29,10 @@ const AppRoutes = () =>{
            <Route 
              path="/produtos"
              element={<ListarProduto/>}
+           />
+           <Route 
+             path="/categorias"
+             element={<ListarCategoria/>}
            />
 
         </Routes>
