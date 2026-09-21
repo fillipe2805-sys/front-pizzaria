@@ -1,5 +1,9 @@
 import React, {useState, useEffect} from "react"
+
+import {Link} from "react-router-dom"
+
 import MenuFuncionario from "../MenuFuncionario/MenuFuncionario"
+import CredentialUser from "../../componentes/CredentialUser"
 import api from "../../services/api"
 
 const ListarProduto = () => {
@@ -34,29 +38,11 @@ const ListarProduto = () => {
             })
     }, [] ) 
 
-    /*
-
-    const arrayProdutos = [
-        {
-            id: 1,
-            nome: "Pizza Margherita",
-            preco: 25.90,
-            descricao: "teste"
-        },
-        {
-            id: 2,
-            nome: "Pizza Pepperoni",
-            preco: 28.90,
-            descricao: "teste"
-        }
-    ];
-
-    */
-
     return (
         <div className="container">
 
             <MenuFuncionario />
+            <CredentialUser title="Lista de Produtos"/>
 
             <div className="table-responsive">
                 <table className="table table-bordered table-striped table-hover">
@@ -102,10 +88,18 @@ const ListarProduto = () => {
                             </tr>
                         ))}
 
-
-
                     </tbody>
                 </table>
+            </div>
+            
+            <div className="text-end mt-3">
+                <Link
+                to="/produtos/novo"
+                className={`btn btn-sucess`}
+                >
+                    <i className="fas fa-plus"></i>
+                    Novo Produto
+                </Link>
             </div>
         </div>
     )
